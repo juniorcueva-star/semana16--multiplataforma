@@ -1,0 +1,17 @@
+{
+  "name": "api-prestamos",
+  "version": "1.0.0",
+  "description": "API REST de préstamos de equipos de laboratorio",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "test": "node --disable-warning=ExperimentalWarning --test"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
